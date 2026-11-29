@@ -37,6 +37,17 @@ export const test = base.extend<LoginFixture>({
             email: user.email,
             password: user.password
         });
+
+        // await page.context().storageState({
+        //     path: 'auth.json'
+        // });
+
+        // use: {
+        //     baseURL: 'https://practicesoftwaretesting.com',
+        //         storageState: 'auth.json'
+        // }
+
+
     }
 
 });

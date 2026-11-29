@@ -1,8 +1,24 @@
 
 # Playwright
+
+# Playwright dependencies
 node_modules/
+
+# Playwright reports
 /test-results/
 /playwright-report/
 /blob-report/
+
+# Playwright cache
 /playwright/.cache/
+
+# Authentication and storage state
 /playwright/.auth/
+/authFile/
+auth.login_userData.json
+auth.password_user.json
+auth.profil_user.json
+
+# Allure reports
+/allure-results/
+/allure-report/
